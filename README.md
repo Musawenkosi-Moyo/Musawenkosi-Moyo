@@ -7,16 +7,18 @@ Hi, I'm Musawenkosi Moyo
  
 ## About Me
  
-I'm Musa, a student and developer from Zimbabwe. I got into coding because I like figuring out how things work, and I've been building stuff ever since.
- 
-Right now I'm mostly into **Java and Spring Boot**. I enjoy the back-end side of things: building REST APIs, working with databases and getting everything to talk to each other properly. I've played around with a lot of other tools too (you'll see the list below), but Spring Boot is where I spend most of my time.
- 
-I learn best by actually building things, breaking them and fixing them again. Some of my projects are rough around the edges, but each one teaches me something new.
- 
-- Currently getting better at Spring Boot, Spring Security and building clean APIs
-- Learning as a student, mostly through hands-on projects
-- Happy to collaborate or just chat about code
-- You can reach me at **moyomusawenkosi1521@gmail.com**
+Hey, I'm Musa, a student and developer from Zimbabwe. I got into programming because I've always enjoyed understanding how things work and finding ways to build things myself.
+
+I'm currently focused on Java and Spring Boot, especially backend development. I enjoy building REST APIs, working with databases and making different parts of an application work together. I've also explored other technologies along the way, but Java and Spring Boot are what I spend most of my time working with.
+
+I believe the best way to learn programming is by building real projects, making mistakes and figuring out how to fix them. I'm still learning and improving with every project I work on.
+
+- Currently improving my skills in Java, Spring Boot and Spring Security
+- Exploring backend development and building better APIs
+- Always working on something new and learning along the way
+- Open to collaboration, sharing ideas and talking about tech
+
+Feel free to reach out at **moyomusawenkosi1521@gmail.com**
 ---
  
 ## Connect With Me
