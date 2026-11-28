@@ -4,7 +4,6 @@ Hi, I'm Musawenkosi Moyo
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Student+developer+from+Zimbabwe;Mostly+into+Java+and+Spring+Boot;Learning+one+project+at+a+time)](https://git.io/typing-svg)
  
 </div>
----
  
 ## About Me
  
@@ -29,7 +28,6 @@ I learn best by actually building things, breaking them and fixing them again. S
   <a href="https://www.instagram.com/sirr.musa"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:moyomusawenkosi1521@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
----
  
 ## Tech Stack
  
@@ -95,7 +93,6 @@ I learn best by actually building things, breaking them and fixing them again. S
 ### Hardware & IoT
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
  
----
  
 ## GitHub Stats
  
@@ -104,11 +101,7 @@ I learn best by actually building things, breaking them and fixing them again. S
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Musawenkosi-Moyo&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" height="170"/>
 <br/>
 <img src="https://streak-stats.demolab.com/?user=Musawenkosi-Moyo&theme=dark&hide_border=false" alt="GitHub Streak"/>
-</div>
----
- 
-<div align="center">
-[![Profile Views](https://komarev.com/ghpvc/?username=Musawenkosi-Moyo&icon=0&color=0)](https://github.com/Musawenkosi-Moyo)
+</div> 
  
 **Thanks for stopping by!**
  
